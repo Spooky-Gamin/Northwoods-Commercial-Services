@@ -36,7 +36,7 @@ h1 span{color:#b9d2ac}
 .button:hover{background:#dbe7d6}
 .button span{font-size:20px;line-height:1}
 .services{background:var(--cream);border-bottom:1px solid var(--line);padding:45px 0 48px}
-.service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .service-card{padding:4px 32px 4px 28px;border-left:1px solid var(--line)}
 .service-card:first-child{padding-left:0;border-left:0}
 .service-card:last-child{padding-right:0}
@@ -57,6 +57,7 @@ h1 span{color:#b9d2ac}
 .rate-card.featured{border-color:#82a17b;border-top:4px solid var(--forest)}
 .rate-title{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:5px 10px;padding:19px 0 15px}
 .rate-title h3{font-size:clamp(18px,2vw,25px);line-height:1.2;letter-spacing:-.03em;color:var(--forest);margin:0}
+.scope-note{border-top:1px solid #e1e6de;padding:14px 0;margin:0;color:var(--muted);font-size:13px}
 .rate-title span{color:#526e58;font-size:12px;font-weight:700}
 dl{margin:0}
 dl div{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;border-top:1px solid #e1e6de;padding:18px 0}
